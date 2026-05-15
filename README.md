@@ -6,7 +6,7 @@ Lisbon, Portugal - open to relocate - O-1A petition approved by USCIS (2023)
 [me@osipov.digital](mailto:me@osipov.digital) - +351 913 281 197  
 [bobr.ai](https://bobr.ai) - [github.com/osipov-anton](https://github.com/osipov-anton) - [x.com/MeOsipov](https://x.com/MeOsipov) - [osipov.digital](https://osipov.digital)
 
-Experienced technical founder who can build from zero and operate the whole business loop. Built **Begemot.ai** to **4M+ users and ~$3.4M FY2025 revenue / ~$1.1M EBITDA**, owning product, engineering, marketing, paid acquisition, finance and operations, including management of a **~$1.5M budget**. Then built **Bobr AI** on frontier model APIs (Claude / GPT). I combine founder-level commercial judgment with hands-on engineering across web, backend, mobile, enterprise integrations and blockchain prototypes.
+Experienced technical founder who can build from zero and operate the whole business loop. Built **Begemot.ai** to **4M+ users and ~$3.4M FY2025 revenue / ~$1.1M EBITDA**, owning product, engineering, marketing, paid acquisition, finance and operations. Then built **Bobr AI** on frontier model APIs (Claude / GPT). I combine founder-level commercial judgment with hands-on engineering across web, backend, mobile, enterprise integrations and blockchain prototypes.
 
 ## Founder Profile
 
